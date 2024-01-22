@@ -4,7 +4,7 @@
 - 설치 가이드
 
 ## 👥 협업 가이드
-- [그라운드 룰](https://github.com/coding-union-kr/siltarae-be/wiki/그라운드-룰)
+- [그라운드 룰|그라운드-룰]
 - 커밋 컨벤션
 - 이슈 컨벤션
 - PR 컨벤션
