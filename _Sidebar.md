@@ -21,3 +21,11 @@
 - 4주차 회고
 - 5주차 회고
 - 6주차 회고
+
+## 💻 Tech Blog
+<details>
+<summary> 🐶 매니 </summary>
+</details>
+<details>
+<summary> 🐣 파덕 </summary>
+</details>
