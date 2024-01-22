@@ -1,4 +1,4 @@
-## ✨ 프로젝트 소개
+## [✨ 프로젝트 소개](https://github.com/coding-union-kr/siltarae-be/wiki)
 - 사용설명서
 - 기술스택
 - 설치 가이드
