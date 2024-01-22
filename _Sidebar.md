@@ -15,7 +15,11 @@
 - 환경변수
 
 ## [[📝 주간 회고|📝-주간-회고]]
-- [[1주차 회고|1주차-팀-회고]]
+<details>
+  <summary> 1주차 회고 </summary>
+
+  - [[1주차 팀 회고|1주차-팀-회고]]
+</details>
 
 <details>
   <summary> 2주차 회고 </summary>
