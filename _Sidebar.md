@@ -15,12 +15,33 @@
 - 환경변수
 
 ## [[📝 주간 회고|📝-주간-회고]]
-- 1주차 회고
-- 2주차 회고
-- 3주차 회고
-- 4주차 회고
-- 5주차 회고
-- 6주차 회고
+- [[1주차 회고|1주차-팀-회고]]
+
+<details>
+  <summary> 2주차 회고 </summary>
+  - [[2주차 팀 회고|2주차-팀-회고]]
+</details>
+
+<details>
+  <summary> 3주차 회고 </summary>
+  - [[3주차 팀 회고|3주차-팀-회고]]
+</details>
+
+<details>
+  <summary> 4주차 회고 </summary>
+  - [[4주차 팀 회고|4주차-팀-회고]]
+</details>
+
+<details>
+  <summary> 5주차 회고 </summary>
+  - [[5주차 팀 회고|5주차-팀-회고]]
+</details>
+
+<details>
+  <summary> 6주차 회고 </summary>
+  - [[6주차 팀 회고|6주차-팀-회고]]
+</details>
+
 
 ## 💻 Tech Blog
 <details>
