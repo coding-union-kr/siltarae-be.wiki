@@ -4,7 +4,7 @@
 - 설치 가이드
 
 ## 📁 산출물
-- [API 명세서](https://documenter.getpostman.com/view/21487328/2sA2r9UN1e)
+- [📋API 명세서](https://documenter.getpostman.com/view/21487328/2sA2r9UN1e)
 - [[📑 ERD|📑-ER-다이어그램]]
 - [[⚙️ 환경변수|⚙️-환경변수]]
 
